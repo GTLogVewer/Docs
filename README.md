@@ -1,0 +1,2 @@
+# Docs
+Log Viewer Documentation
